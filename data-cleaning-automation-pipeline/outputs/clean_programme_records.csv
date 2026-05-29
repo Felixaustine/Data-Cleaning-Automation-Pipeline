@@ -1,0 +1,501 @@
+record_id,client_name,site,visit_date,service_type,age,phone
+1,Cheryl Wanjiku,Kibera,2025-10-20,Counselling,42.0,716318605
+2,James Mwangi,Embakasi,2025-03-13,Follow Up,47.0,740825193
+3,Samuel Otieno,Kibera,2025-04-18,Screening,28.0,739026640
+4,Brian Wanjiku,Mathare,2025-04-05,Follow Up,17.0,746110693
+5,Purity Wanjiku,Roysambu,2025-09-04,Counselling,16.0,780368643
+6,James Kariuki,,2025-05-12,Health Talk,56.0,700493648
+7,Rose Auma,Kasarani,,,46.0,716738697
+8,Njoroge Omondi,Roysambu,2025-10-16,Follow Up,27.0,734331915
+9,Hassan Auma,Kasarani,2025-03-01,,18.0,726117327
+10,Grace Kariuki,Mathare,2025-03-31,Referral,25.0,768818313
+11,Purity Kariuki,,,Referral,27.0,734955571
+12,David Mwangi,Roysambu,,Referral,61.0,700037982
+13,Mary Auma,Langata,2025-01-03,Counselling,62.0,713479632
+14,Felix Wanjiku,Roysambu,2025-03-20,,34.0,726075752
+15,Rose Wanjiku,Mathare,2025-04-28,Screening,32.0,776886746
+16,Esther Otieno,Langata,2025-03-03,Counselling,68.0,754015534
+17,Achieng Auma,Langata,,Health Talk,33.0,743808557
+18,Brian Otieno,Embakasi,,Referral,28.0,716340532
+19,Kevin Wanjiku,Mathare,2025-10-10,Counselling,50.0,721748041
+20,Mary Omondi,Roysambu,2025-02-21,Follow Up,47.0,739410579
+21,Lilian Wanjiku,Embakasi,,Screening,42.0,759766129
+22,Cheryl Ochieng,Langata,2025-05-11,Health Talk,22.0,723160196
+23,Lilian Omondi,Roysambu,2025-01-04,Health Talk,,720445672
+24,Achieng Auma,,2025-02-06,Referral,24.0,764560955
+25,Kevin Kariuki,Kibera,2025-08-04,Counselling,67.0,796502247
+26,Felix Omondi,Kibera,,Referral,55.0,731096126
+27,Felix Otieno,Langata,2025-02-03,Counselling,19.0,733146310
+28,Brian Ochieng,Dagoretti,,Health Talk,63.0,771384306
+29,Mary Otieno,Mathare,2025-09-08,,53.0,739911586
+30,Kevin Kariuki,Roysambu,,Referral,55.0,796784363
+31,David Omondi,Kasarani,2025-06-19,Screening,18.0,757150296
+32,Oscar Ochieng,Embakasi,2025-07-01,,31.0,778888767
+33,Grace Auma,Kasarani,2025-02-26,,43.0,747103171
+34,Hassan Wanjiku,Embakasi,2025-07-02,Counselling,32.0,798014156
+35,Kevin Ochieng,Kibera,2025-05-22,Screening,49.0,799614883
+36,James Auma,,2025-10-22,Screening,25.0,782644852
+37,Lilian Wanjiku,Roysambu,2025-09-05,Follow Up,60.0,709479470
+38,Samuel Otieno,Kibera,,Follow Up,17.0,709054624
+39,Felix Omondi,Dagoretti,,Counselling,38.0,719289241
+40,Brian Auma,Embakasi,2025-10-06,Referral,55.0,728508709
+41,Kevin Wanjiku,,2025-09-18,Screening,39.0,733303616
+42,Samuel Ochieng,Kasarani,2025-01-27,Screening,65.0,796549020
+43,Kevin Mwangi,Kibera,2025-08-19,Screening,57.0,716953384
+44,Purity Wanjiku,Embakasi,2025-05-04,Referral,24.0,773259175
+45,Cheryl Mwangi,,2025-09-09,Follow Up,34.0,764879470
+46,Rose Wanjiku,Dagoretti,2025-03-08,Screening,41.0,720193108
+47,Cheryl Mwangi,Kibera,,Health Talk,42.0,799639222
+48,Felix Ochieng,Kibera,,Counselling,69.0,752040874
+49,Brian Kariuki,Kibera,,,52.0,718697136
+50,Rose Ochieng,Roysambu,,Screening,52.0,798647597
+51,James Mwangi,Kibera,2025-09-19,Counselling,16.0,744484494
+52,Kevin Mwangi,,2025-05-28,Counselling,40.0,741729693
+53,Brian Auma,Kibera,2025-05-25,Referral,36.0,792601814
+54,Njoroge Auma,Roysambu,2025-05-05,,43.0,703921960
+55,Felix Mwangi,Embakasi,2025-08-11,,21.0,711424463
+56,Oscar Mwangi,Roysambu,2025-01-09,Health Talk,25.0,709141228
+57,Achieng Wanjiku,Kibera,2025-03-05,Health Talk,56.0,751918402
+58,Grace Ochieng,Mathare,2025-10-23,,41.0,752238427
+59,Grace Ochieng,Mathare,2025-10-13,,28.0,706978077
+60,Grace Omondi,,2025-09-30,Counselling,55.0,735265354
+61,Lilian Otieno,Mathare,2025-10-08,Health Talk,23.0,776989966
+62,Cheryl Omondi,Mathare,2025-02-13,,52.0,798837236
+63,Brian Mwangi,Roysambu,2025-09-07,,26.0,760328083
+64,Mary Otieno,Kibera,,Screening,21.0,781330893
+65,Purity Wanjiku,,,Follow Up,38.0,790966303
+66,Kevin Wanjiku,Dagoretti,2025-03-25,Follow Up,62.0,758821760
+67,Oscar Kariuki,Kibera,2025-07-04,Follow Up,16.0,798849782
+68,Brian Auma,Embakasi,2025-09-08,,36.0,769206351
+69,Samuel Otieno,Langata,2025-04-18,Referral,40.0,711986583
+70,Purity Wanjiku,Embakasi,2025-02-09,Health Talk,31.0,774001812
+71,Purity Wanjiku,Embakasi,2025-12-10,Counselling,28.0,747733620
+72,David Mwangi,Mathare,2025-02-15,Follow Up,43.0,753356103
+73,Lilian Omondi,Mathare,2025-06-14,Screening,27.0,726587878
+74,Mary Otieno,,2025-04-07,Follow Up,50.0,765687028
+75,David Omondi,Langata,2025-06-07,Follow Up,55.0,779909971
+76,Hassan Auma,,2025-02-21,Referral,25.0,774424429
+77,Cheryl Kariuki,Kibera,,Screening,67.0,798876479
+78,Esther Otieno,Mathare,,Counselling,34.0,754170873
+79,Hassan Kariuki,Kasarani,2025-02-16,Referral,22.0,767319757
+80,Njoroge Mwangi,Kasarani,,Screening,60.0,717598024
+81,Achieng Mwangi,Kibera,,Referral,31.0,788558387
+82,Samuel Otieno,Kibera,2025-08-21,Screening,37.0,784596803
+83,Mary Wanjiku,Dagoretti,2025-06-09,Counselling,65.0,780368125
+84,Grace Otieno,Mathare,2025-10-01,Screening,17.0,766500384
+85,Kevin Otieno,Roysambu,2025-07-11,Screening,44.0,763534811
+86,Cheryl Wanjiku,Kibera,2025-06-06,Screening,25.0,711532037
+87,David Otieno,Kibera,2025-03-08,Follow Up,47.0,762508104
+88,Felix Otieno,Embakasi,2025-10-07,Counselling,18.0,722846300
+89,James Auma,Embakasi,2025-05-18,Screening,38.0,752907182
+90,Lilian Kariuki,Langata,2025-03-05,Health Talk,64.0,758744742
+91,Lilian Kariuki,,2025-03-07,Counselling,,741237119
+92,David Kariuki,Kibera,2025-09-21,Follow Up,38.0,745802680
+93,Ivy Omondi,Kibera,2025-04-06,,51.0,748641953
+94,Oscar Ochieng,Kibera,2025-03-18,Referral,50.0,746181150
+95,Felix Omondi,Dagoretti,,Referral,36.0,792809825
+96,Cheryl Otieno,,2025-10-17,Health Talk,49.0,796504996
+97,Cheryl Mwangi,Mathare,2025-07-31,Follow Up,68.0,784601496
+98,Lilian Otieno,Kibera,2025-01-20,Health Talk,27.0,712991598
+99,Cheryl Mwangi,Kasarani,2025-09-28,Follow Up,25.0,774050730
+100,Samuel Auma,,2025-12-09,Health Talk,20.0,750337019
+101,David Wanjiku,Langata,2025-05-01,Follow Up,39.0,732260109
+102,Brian Ochieng,Embakasi,,Screening,21.0,722852464
+103,Esther Wanjiku,Langata,,Health Talk,49.0,785583361
+104,David Ochieng,Embakasi,2025-10-25,Referral,35.0,794756826
+105,Samuel Auma,Kasarani,2025-09-03,Health Talk,64.0,728693856
+106,Brian Omondi,Dagoretti,2025-03-05,Health Talk,28.0,795331139
+107,Njoroge Auma,Kasarani,,,,722553460
+108,Cheryl Otieno,Kibera,2025-01-16,,58.0,745358052
+109,Njoroge Wanjiku,Mathare,,Health Talk,69.0,735418840
+110,Njoroge Mwangi,Kibera,2025-07-02,Screening,38.0,750018516
+111,Esther Ochieng,Langata,,Counselling,59.0,772311196
+112,David Auma,Dagoretti,2025-05-19,Health Talk,37.0,702895396
+113,Njoroge Otieno,Roysambu,2025-05-02,Referral,63.0,757667578
+114,Ivy Mwangi,Kasarani,2025-04-09,Screening,57.0,704745275
+115,David Auma,Dagoretti,2025-04-16,,51.0,713264745
+116,Mary Ochieng,Embakasi,2025-04-23,Screening,46.0,770219871
+117,Ivy Wanjiku,,2025-04-05,,18.0,763074665
+118,Felix Otieno,Dagoretti,,Health Talk,63.0,726015401
+119,Hassan Kariuki,Kasarani,,Referral,57.0,750152781
+120,Achieng Wanjiku,,2025-01-27,Follow Up,46.0,797914064
+121,Samuel Auma,Roysambu,2025-03-17,Counselling,63.0,735961327
+122,Purity Kariuki,Langata,,Screening,29.0,705000908
+123,Hassan Mwangi,Kasarani,,Counselling,40.0,714229992
+124,Brian Kariuki,Embakasi,,Health Talk,50.0,701670768
+125,Samuel Omondi,Langata,2025-03-16,Counselling,57.0,754757853
+126,Cheryl Ochieng,Kasarani,2025-06-22,Health Talk,16.0,709380569
+127,Lilian Wanjiku,Mathare,2025-05-03,Referral,28.0,759649884
+128,Purity Otieno,,,Health Talk,32.0,789057444
+129,Cheryl Ochieng,Langata,2025-01-13,Referral,25.0,797457739
+130,Esther Kariuki,Kibera,2025-07-05,Follow Up,29.0,710372169
+131,Samuel Auma,Mathare,2025-09-09,Health Talk,16.0,721139630
+132,Lilian Auma,Roysambu,2025-10-21,Screening,,798955142
+133,Lilian Otieno,Embakasi,2025-06-10,Counselling,58.0,728929665
+134,Grace Wanjiku,Kibera,2025-06-09,Counselling,21.0,779387676
+135,Rose Omondi,,2025-10-14,Follow Up,46.0,786536440
+136,Hassan Auma,Mathare,2025-03-01,Follow Up,50.0,771160502
+137,Esther Kariuki,Mathare,2025-03-24,Counselling,26.0,780299704
+138,Esther Auma,Embakasi,2025-01-15,Health Talk,40.0,729606946
+139,Grace Mwangi,Mathare,2025-10-11,Screening,16.0,718409027
+140,David Wanjiku,Langata,2025-03-30,,23.0,722674584
+141,Achieng Omondi,Roysambu,,Screening,59.0,728687857
+142,Esther Otieno,Kibera,,Health Talk,64.0,786700837
+143,James Mwangi,Embakasi,2025-05-10,,18.0,770513981
+144,Grace Otieno,Mathare,2025-02-16,Follow Up,34.0,799104135
+145,Brian Wanjiku,Mathare,2025-06-26,Referral,23.0,711086848
+146,Njoroge Kariuki,Roysambu,2025-02-13,,51.0,787817594
+147,Felix Ochieng,Dagoretti,,Health Talk,61.0,711475363
+148,Achieng Otieno,,2025-06-01,Health Talk,34.0,704629972
+149,David Auma,Kibera,2025-12-04,Referral,24.0,769817434
+150,Ivy Otieno,Roysambu,2025-03-23,Health Talk,50.0,746841493
+151,Achieng Wanjiku,Dagoretti,2025-02-04,Referral,37.0,774022984
+152,Mary Mwangi,Kibera,2025-09-07,Health Talk,68.0,782595871
+153,Lilian Otieno,Roysambu,,Counselling,62.0,709206458
+154,Ivy Auma,Embakasi,2025-03-05,Referral,47.0,777280302
+155,Grace Ochieng,Langata,2025-08-20,Screening,21.0,717510951
+156,James Mwangi,Embakasi,,Counselling,40.0,780758480
+157,Grace Auma,Kibera,,Counselling,51.0,785015609
+158,Oscar Auma,Kibera,2025-09-20,Counselling,35.0,731530920
+159,Mary Auma,Mathare,2025-10-11,Health Talk,37.0,719512561
+160,James Kariuki,Kibera,2025-05-09,Follow Up,36.0,731598429
+161,Purity Kariuki,Dagoretti,2025-04-26,Follow Up,68.0,721164445
+162,David Wanjiku,Mathare,2025-09-09,Screening,61.0,788583323
+163,James Ochieng,Kibera,2025-03-08,Health Talk,41.0,789568637
+164,Hassan Otieno,Dagoretti,2025-03-17,Health Talk,23.0,780888554
+165,Cheryl Kariuki,Mathare,,Follow Up,51.0,728614091
+166,Purity Otieno,Roysambu,2025-09-11,,22.0,730119440
+167,Felix Omondi,Kibera,,Screening,17.0,775239134
+168,Oscar Otieno,Embakasi,,Follow Up,34.0,702462419
+169,Njoroge Otieno,Kasarani,2025-04-06,Screening,25.0,771070818
+170,Grace Ochieng,Dagoretti,2025-03-30,Screening,63.0,764230318
+171,Kevin Otieno,Roysambu,2025-09-09,Referral,65.0,792080095
+172,Lilian Ochieng,Kasarani,2025-04-06,Referral,35.0,740242451
+173,James Otieno,Roysambu,2025-06-08,Counselling,49.0,709200944
+174,Oscar Ochieng,Langata,2025-05-03,Health Talk,24.0,739810921
+175,Grace Ochieng,Mathare,2025-08-18,Health Talk,60.0,740273891
+176,Achieng Wanjiku,,2025-01-26,Health Talk,59.0,710285117
+177,Felix Auma,Roysambu,2025-05-05,Referral,64.0,763607980
+178,Esther Kariuki,Mathare,2025-02-27,Follow Up,17.0,768612739
+179,Kevin Otieno,,,Referral,60.0,799395896
+180,Lilian Kariuki,Mathare,2025-01-04,Health Talk,16.0,781741238
+181,Hassan Ochieng,Roysambu,2025-01-02,Follow Up,37.0,799731592
+182,Grace Ochieng,Dagoretti,,Follow Up,29.0,763743157
+183,Samuel Otieno,Kasarani,2025-10-09,,41.0,790706670
+184,Lilian Ochieng,Mathare,2025-08-31,Screening,57.0,710032132
+185,Grace Kariuki,Roysambu,,Referral,49.0,715645093
+186,James Wanjiku,Kasarani,2025-09-10,,56.0,719943463
+187,Felix Otieno,Kibera,2025-01-30,Follow Up,44.0,784196830
+188,Grace Omondi,Mathare,2025-05-05,Screening,18.0,752250450
+189,Rose Wanjiku,,2025-10-15,,39.0,723797627
+190,Mary Ochieng,Kasarani,,,23.0,770752604
+191,Rose Auma,Dagoretti,2025-02-18,Follow Up,,703141427
+192,Rose Kariuki,Mathare,2025-03-11,Health Talk,44.0,722647898
+193,Kevin Omondi,Langata,2025-08-14,Follow Up,38.0,779361744
+194,Kevin Auma,Embakasi,2025-01-19,Referral,35.0,789589012
+195,Grace Kariuki,Mathare,2025-03-14,Follow Up,19.0,775147157
+196,Felix Otieno,Kasarani,,,19.0,753239338
+197,Grace Kariuki,Roysambu,2025-03-16,Referral,24.0,742940399
+198,Hassan Otieno,Langata,2025-04-28,Screening,41.0,755689307
+199,Samuel Ochieng,,,,25.0,709262193
+200,Mary Ochieng,Mathare,2025-06-01,Follow Up,23.0,709372501
+201,Cheryl Auma,Kibera,2025-02-02,,46.0,759141819
+202,Kevin Otieno,Kibera,2025-01-13,Health Talk,25.0,710921410
+203,Oscar Omondi,Kibera,2025-09-30,Counselling,16.0,767233419
+204,David Omondi,,2025-08-29,Counselling,30.0,781455282
+205,Grace Omondi,,,Screening,35.0,777607045
+206,Rose Mwangi,Dagoretti,,Referral,33.0,729645595
+207,Lilian Otieno,Kibera,2025-08-24,Screening,56.0,732918256
+208,Hassan Omondi,Langata,2025-02-17,Health Talk,65.0,723633207
+209,David Otieno,Roysambu,2025-03-21,Health Talk,20.0,772632886
+210,Njoroge Mwangi,Mathare,,,27.0,741354399
+211,Ivy Mwangi,Kasarani,2025-10-16,Referral,37.0,764392060
+212,Njoroge Otieno,Kibera,2025-07-03,Referral,31.0,735219787
+213,Samuel Otieno,Kasarani,2025-06-29,Referral,47.0,741420114
+214,Brian Auma,,2025-03-17,Referral,52.0,713686223
+215,Grace Mwangi,Kasarani,,Counselling,52.0,731973858
+216,Oscar Ochieng,Kibera,2025-09-07,Referral,35.0,794666418
+217,Samuel Auma,Kasarani,2025-04-02,Health Talk,66.0,783579219
+218,Njoroge Ochieng,Kibera,2025-10-01,Screening,26.0,714048133
+219,Mary Otieno,Dagoretti,,Counselling,21.0,752673417
+220,Kevin Kariuki,Kibera,2025-09-12,Screening,17.0,717778905
+221,Purity Ochieng,,2025-02-19,Screening,52.0,729746350
+222,David Auma,Mathare,2025-09-29,Health Talk,31.0,780429571
+223,Achieng Otieno,Roysambu,,Follow Up,49.0,705485793
+224,Samuel Mwangi,Embakasi,2025-08-17,,27.0,736372108
+225,Brian Omondi,Kasarani,2025-08-04,Health Talk,23.0,788644866
+226,Oscar Otieno,Roysambu,2025-01-27,Health Talk,56.0,733551530
+227,Oscar Kariuki,Dagoretti,2025-03-08,Follow Up,42.0,718550876
+228,Mary Mwangi,Kibera,2025-08-06,Screening,16.0,717300137
+229,Oscar Wanjiku,Kibera,2025-10-22,Health Talk,48.0,777121249
+230,Njoroge Ochieng,Kasarani,2025-03-22,,25.0,770951830
+231,Samuel Wanjiku,Roysambu,,Health Talk,59.0,782281884
+232,James Otieno,,2025-02-06,Follow Up,19.0,726573613
+233,Njoroge Kariuki,Kibera,2025-03-02,Screening,,704862121
+234,Ivy Wanjiku,Mathare,,Follow Up,38.0,764978377
+235,Rose Wanjiku,Dagoretti,,Screening,24.0,726662773
+236,Esther Wanjiku,Kasarani,2025-10-13,Follow Up,29.0,713606654
+237,Samuel Mwangi,Langata,2025-10-11,Screening,24.0,783774374
+238,Rose Ochieng,Kibera,2025-03-21,Health Talk,51.0,794589231
+239,Ivy Omondi,Langata,,,48.0,711522624
+240,Achieng Wanjiku,Embakasi,,Follow Up,37.0,754663601
+241,Esther Wanjiku,Mathare,2025-05-18,Referral,25.0,706660896
+242,Grace Mwangi,Roysambu,2025-02-23,Follow Up,68.0,751437193
+243,Samuel Ochieng,Kibera,,Referral,69.0,767444011
+244,Cheryl Wanjiku,Kibera,2025-10-22,,28.0,758978410
+245,Esther Wanjiku,,2025-10-25,Follow Up,19.0,717233562
+246,Esther Ochieng,Kasarani,,Referral,58.0,707971471
+247,Njoroge Mwangi,Mathare,2025-09-12,,40.0,747397787
+248,Brian Mwangi,Kibera,2025-02-17,,35.0,749273188
+249,Oscar Wanjiku,Mathare,2025-07-08,,67.0,714739439
+250,Njoroge Otieno,Kibera,2025-05-08,Counselling,47.0,774810956
+251,Oscar Omondi,Dagoretti,2025-12-07,,38.0,787128321
+252,Rose Otieno,Kibera,2025-05-11,Counselling,56.0,727145654
+253,Cheryl Otieno,Roysambu,2025-04-09,,55.0,735062773
+254,Achieng Kariuki,Mathare,2025-10-14,Referral,27.0,703497309
+255,Hassan Ochieng,Kibera,,Counselling,35.0,705847457
+256,Njoroge Otieno,Mathare,,Referral,31.0,752864624
+257,Brian Mwangi,Embakasi,,Counselling,34.0,730250126
+258,Purity Ochieng,Embakasi,,Screening,17.0,766868747
+259,James Ochieng,Dagoretti,,,35.0,789464807
+260,Samuel Omondi,,,,33.0,710345078
+261,Hassan Omondi,Mathare,2025-10-24,Counselling,69.0,783284062
+262,Kevin Mwangi,Kasarani,,,25.0,763094334
+263,Brian Omondi,Mathare,2025-02-17,Follow Up,33.0,798043856
+264,James Omondi,Kibera,2025-01-16,Screening,29.0,746972621
+265,Kevin Otieno,Langata,2025-03-06,Counselling,58.0,738217375
+266,James Otieno,Roysambu,2025-05-06,Counselling,57.0,757600549
+267,Hassan Kariuki,Mathare,2025-03-19,Counselling,56.0,752546214
+268,Lilian Otieno,Kibera,,Follow Up,25.0,757390793
+269,Cheryl Ochieng,,,Screening,66.0,751322600
+270,Njoroge Omondi,Embakasi,2025-02-11,Referral,39.0,738003696
+271,Njoroge Omondi,Dagoretti,2025-05-18,Counselling,24.0,734480427
+272,David Kariuki,,2025-05-06,Referral,45.0,714075403
+273,Felix Omondi,Mathare,2025-02-06,Health Talk,37.0,791678410
+274,Brian Kariuki,,2025-05-12,Referral,15.0,746131961
+275,Felix Mwangi,Mathare,,Referral,65.0,784045547
+276,Lilian Wanjiku,Mathare,2025-03-03,Counselling,47.0,731367820
+277,Grace Ochieng,Langata,2025-07-14,,53.0,703380677
+278,Ivy Wanjiku,Kibera,,Referral,26.0,777566416
+279,Achieng Auma,Mathare,2025-06-04,Screening,60.0,745122547
+280,Oscar Auma,Kibera,,Referral,41.0,745447744
+281,Purity Kariuki,Kasarani,2025-09-28,Screening,17.0,781981556
+282,Samuel Wanjiku,,2025-09-01,Screening,23.0,745803933
+283,James Otieno,Embakasi,,Counselling,64.0,749451504
+284,Brian Kariuki,Mathare,,Counselling,34.0,778652757
+285,Esther Ochieng,Embakasi,2025-04-06,Health Talk,25.0,793735764
+286,James Auma,Mathare,2025-01-25,,23.0,711787610
+287,Oscar Mwangi,,2025-07-21,Referral,42.0,713330225
+288,Lilian Mwangi,Embakasi,2025-08-03,Follow Up,15.0,776428334
+289,Rose Wanjiku,Mathare,2025-04-09,Referral,44.0,799153033
+290,Purity Mwangi,Dagoretti,2025-02-25,Follow Up,62.0,765572165
+291,David Mwangi,Langata,2025-05-10,Screening,15.0,742359654
+292,Brian Kariuki,Embakasi,2025-01-06,,41.0,707030058
+293,Samuel Wanjiku,,2025-10-13,Screening,36.0,749565945
+294,Njoroge Otieno,Kasarani,2025-05-18,Health Talk,65.0,785271217
+295,Oscar Wanjiku,Mathare,2025-04-04,Health Talk,41.0,732005352
+296,Ivy Omondi,,2025-04-27,Counselling,55.0,728119364
+297,Rose Otieno,Kasarani,,,69.0,715833946
+298,Samuel Kariuki,Embakasi,2025-11-06,Screening,54.0,746776122
+299,Ivy Wanjiku,,2025-10-08,Health Talk,48.0,758621350
+300,Grace Otieno,Kibera,2025-02-13,Follow Up,63.0,711828783
+301,Purity Mwangi,Roysambu,2025-03-26,,60.0,762585078
+302,James Omondi,Kibera,2025-08-04,Screening,27.0,730463794
+303,Grace Mwangi,Kasarani,,Follow Up,16.0,732567374
+304,Hassan Kariuki,Kasarani,2025-10-27,Follow Up,54.0,747642234
+305,Samuel Omondi,Langata,2025-01-26,Counselling,35.0,716877895
+306,Cheryl Omondi,Mathare,2025-03-22,Counselling,31.0,769798355
+307,Mary Kariuki,Roysambu,2025-08-07,Counselling,38.0,756436711
+308,Esther Otieno,Dagoretti,2025-07-28,Referral,43.0,761021519
+309,David Mwangi,Mathare,2025-08-25,Referral,20.0,712461645
+310,David Otieno,,2025-01-09,Screening,65.0,723719996
+311,David Otieno,Kasarani,2025-02-10,Counselling,67.0,799409677
+312,Samuel Otieno,Langata,,Referral,35.0,701491567
+313,Grace Otieno,Langata,,Referral,21.0,723300377
+314,Oscar Mwangi,Kibera,2025-02-16,Screening,53.0,765374136
+315,Achieng Mwangi,Langata,,Health Talk,63.0,779307910
+316,James Wanjiku,Kasarani,2025-07-23,Screening,24.0,725919330
+317,Oscar Ochieng,Mathare,2025-01-21,Follow Up,46.0,763047500
+318,Samuel Wanjiku,Mathare,2025-03-31,Follow Up,58.0,776544409
+319,Ivy Auma,,2025-08-10,Health Talk,20.0,778090123
+320,Achieng Wanjiku,Roysambu,2025-05-31,Referral,46.0,731608436
+321,Purity Mwangi,Langata,2025-02-12,Referral,30.0,755223347
+322,Esther Omondi,Langata,2025-07-23,Counselling,19.0,792450257
+323,Grace Omondi,Kibera,2025-05-14,Counselling,22.0,714875590
+324,Ivy Wanjiku,Dagoretti,,Follow Up,58.0,755774495
+325,Oscar Auma,Langata,2025-06-21,Screening,18.0,785761028
+326,Achieng Otieno,Kibera,2025-08-19,Referral,27.0,718190022
+327,Purity Mwangi,Kibera,2025-05-04,Follow Up,16.0,732378018
+328,Mary Otieno,Kibera,,Referral,17.0,757276596
+329,Felix Otieno,Embakasi,2025-07-25,Screening,41.0,724333970
+330,Samuel Ochieng,Dagoretti,2025-10-27,Referral,63.0,794779069
+331,Felix Otieno,Embakasi,2025-06-15,,67.0,792587272
+332,Njoroge Auma,Kasarani,2025-07-24,Counselling,15.0,722125345
+333,David Wanjiku,Embakasi,2025-08-03,Counselling,32.0,777712210
+334,Lilian Otieno,Dagoretti,,Screening,48.0,727169907
+335,Samuel Mwangi,Roysambu,2025-07-07,Health Talk,40.0,789592765
+336,Samuel Wanjiku,Embakasi,2025-02-09,Referral,69.0,743270158
+337,Grace Otieno,Mathare,2025-10-07,,25.0,745043268
+338,Rose Wanjiku,Kibera,2025-01-20,,68.0,734615064
+339,Achieng Kariuki,Kibera,2025-01-31,Follow Up,37.0,760926748
+340,Rose Otieno,Dagoretti,2025-09-08,Referral,56.0,725026971
+341,James Otieno,Langata,2025-03-02,Follow Up,42.0,713308328
+342,Brian Otieno,Dagoretti,2025-09-13,Referral,43.0,739342658
+343,Ivy Otieno,,2025-06-25,Counselling,42.0,766427131
+344,Brian Otieno,Kibera,2025-05-04,Counselling,33.0,796949152
+345,Mary Omondi,Embakasi,2025-10-13,Health Talk,64.0,756132017
+346,Kevin Omondi,Mathare,2025-01-20,Follow Up,37.0,788914525
+347,Lilian Ochieng,Langata,2025-01-06,Screening,51.0,707591177
+348,Brian Omondi,Roysambu,2025-08-02,Screening,59.0,744931723
+349,Achieng Wanjiku,Kibera,2025-04-07,,36.0,780884590
+350,Kevin Otieno,Roysambu,,,24.0,751004036
+351,Esther Mwangi,Langata,2025-02-21,Screening,34.0,744086885
+352,Esther Kariuki,Mathare,,Counselling,39.0,723926462
+353,Kevin Mwangi,Mathare,2025-06-23,,69.0,757945872
+354,Rose Ochieng,Mathare,2025-09-06,Referral,44.0,762854135
+355,Kevin Omondi,Kasarani,2025-07-21,Health Talk,34.0,728139792
+356,Hassan Kariuki,Kasarani,,Health Talk,38.0,776617806
+357,Felix Ochieng,Mathare,,Referral,29.0,776630762
+358,Kevin Otieno,Roysambu,,Referral,17.0,792085079
+359,Hassan Ochieng,Kasarani,,Referral,24.0,702026510
+360,Samuel Kariuki,Dagoretti,2025-05-07,Health Talk,21.0,750042326
+361,Brian Otieno,Mathare,2025-06-21,Referral,60.0,757884441
+362,Rose Mwangi,,2025-02-08,Follow Up,52.0,758753044
+363,Samuel Auma,Dagoretti,2025-11-04,Screening,21.0,727540986
+364,Esther Ochieng,Mathare,2025-09-15,Follow Up,16.0,708131682
+365,Rose Mwangi,Embakasi,2025-01-11,Screening,37.0,729548767
+366,Brian Ochieng,Roysambu,2025-03-13,Screening,42.0,748780267
+367,Lilian Ochieng,,2025-04-09,Screening,68.0,776329162
+368,Grace Wanjiku,Kibera,2025-08-09,Follow Up,30.0,792523843
+369,Mary Mwangi,Kibera,2025-03-30,Counselling,47.0,751037757
+370,Achieng Wanjiku,,,Health Talk,21.0,706958198
+371,Achieng Omondi,Mathare,2025-10-03,Counselling,16.0,787900599
+372,Cheryl Auma,Kasarani,,Referral,48.0,727591427
+373,Felix Otieno,Kibera,2025-07-03,Follow Up,42.0,758066643
+374,James Omondi,Kibera,2025-06-20,Screening,53.0,746663371
+375,Hassan Auma,Mathare,2025-05-21,Counselling,45.0,766715048
+376,Cheryl Mwangi,Kibera,2025-02-10,,69.0,727849279
+377,Oscar Kariuki,Embakasi,2025-05-31,Follow Up,24.0,704876982
+378,Rose Mwangi,Roysambu,2025-05-23,Screening,23.0,705394787
+379,Esther Wanjiku,Mathare,,Health Talk,61.0,752579000
+380,Lilian Otieno,Embakasi,2025-02-16,Health Talk,36.0,759313325
+381,Purity Wanjiku,Embakasi,2025-04-27,Health Talk,45.0,790952600
+382,Rose Wanjiku,Kasarani,2025-07-07,Counselling,59.0,748907125
+383,Lilian Ochieng,Dagoretti,2025-04-26,Counselling,65.0,792583648
+384,Oscar Auma,Embakasi,2025-09-26,Follow Up,42.0,712695449
+385,Njoroge Ochieng,Roysambu,2025-10-11,,17.0,726361531
+386,Rose Kariuki,Langata,2025-06-04,,39.0,752066422
+387,Purity Ochieng,Roysambu,,Referral,31.0,765445346
+388,Samuel Wanjiku,,2025-09-03,Screening,31.0,796651710
+389,Oscar Wanjiku,Dagoretti,2025-07-01,Health Talk,42.0,799575153
+390,Cheryl Wanjiku,Dagoretti,2025-03-11,Referral,29.0,720271306
+391,David Wanjiku,Embakasi,2025-04-26,Follow Up,23.0,764582529
+392,Kevin Wanjiku,Kasarani,2025-06-07,Referral,19.0,735532749
+393,Kevin Auma,Mathare,2025-01-14,Screening,68.0,763009561
+394,Felix Ochieng,Langata,2025-10-03,Screening,46.0,738710084
+395,Njoroge Omondi,Mathare,2025-09-13,Referral,17.0,744481108
+396,Grace Otieno,Roysambu,2025-09-05,Screening,15.0,768666400
+397,Samuel Kariuki,Kasarani,2025-07-14,Follow Up,30.0,775536085
+398,David Mwangi,Dagoretti,2025-03-04,Health Talk,67.0,703161670
+399,Mary Kariuki,Kasarani,2025-05-10,Health Talk,46.0,744824522
+400,Mary Otieno,Langata,,Health Talk,24.0,793934251
+401,Esther Auma,,,Health Talk,28.0,745666921
+402,Esther Kariuki,Roysambu,2025-09-10,Health Talk,58.0,738959621
+403,Rose Auma,Kasarani,2025-02-23,Counselling,16.0,799867096
+404,Grace Otieno,Kibera,2025-02-03,Screening,25.0,712964732
+405,Purity Ochieng,Kibera,2025-08-06,,40.0,743192379
+406,James Otieno,Embakasi,2025-12-01,Counselling,64.0,748411610
+407,Felix Wanjiku,Embakasi,2025-04-03,Counselling,35.0,703145494
+408,Brian Wanjiku,Langata,2025-04-28,Referral,35.0,790613176
+409,Achieng Wanjiku,,2025-02-27,Follow Up,57.0,701081788
+410,Cheryl Wanjiku,,2025-08-20,Referral,57.0,799190455
+411,Felix Wanjiku,Dagoretti,,Referral,30.0,771744827
+412,Esther Otieno,Roysambu,,Screening,67.0,730873159
+413,Ivy Ochieng,Langata,,Screening,41.0,782491711
+414,Esther Otieno,Langata,2025-06-01,Health Talk,66.0,724509417
+415,Achieng Wanjiku,,,,23.0,737197308
+416,Kevin Mwangi,,2025-06-02,Counselling,31.0,753340997
+417,Rose Ochieng,Langata,2025-02-20,Referral,69.0,702311417
+418,Njoroge Mwangi,Mathare,,Follow Up,27.0,733956924
+419,Hassan Otieno,Langata,2025-06-05,Health Talk,40.0,724699304
+420,Cheryl Otieno,Mathare,2025-09-03,Health Talk,56.0,776392211
+421,Hassan Mwangi,Roysambu,,Screening,33.0,722724450
+422,Ivy Auma,Kibera,2025-04-03,Referral,22.0,737674924
+423,Samuel Otieno,Kibera,2025-04-24,Referral,66.0,716116899
+424,Brian Mwangi,Kasarani,2025-05-27,Health Talk,30.0,783383458
+425,Mary Mwangi,Dagoretti,2025-09-02,Referral,55.0,746463452
+426,Grace Otieno,Embakasi,2025-02-06,Counselling,67.0,789072130
+427,Purity Mwangi,Langata,2025-08-25,Counselling,31.0,787764006
+428,Oscar Kariuki,Dagoretti,2025-08-04,Health Talk,30.0,759728191
+429,Esther Auma,,2025-10-04,Counselling,23.0,727311880
+430,David Kariuki,Langata,,Screening,46.0,745847601
+431,Samuel Kariuki,Embakasi,2025-01-13,Screening,31.0,715223337
+432,Grace Ochieng,Kibera,2025-04-29,Health Talk,18.0,761563938
+433,Esther Otieno,Mathare,,Health Talk,50.0,772702058
+434,Ivy Otieno,Roysambu,2025-08-23,Referral,54.0,749355463
+435,Oscar Wanjiku,Embakasi,,Referral,68.0,701480638
+436,Ivy Ochieng,Mathare,2025-09-24,Follow Up,46.0,763258845
+437,Felix Kariuki,Kibera,,Health Talk,27.0,788038242
+438,Mary Omondi,Kasarani,,,28.0,729213278
+439,Lilian Ochieng,Mathare,,Health Talk,53.0,763310268
+440,Achieng Mwangi,Kibera,2025-08-01,Follow Up,25.0,776235695
+441,Achieng Otieno,Roysambu,2025-05-18,Follow Up,15.0,794844734
+442,Kevin Kariuki,,2025-04-03,Counselling,24.0,748908855
+443,Oscar Wanjiku,Dagoretti,,Counselling,48.0,729126460
+444,Njoroge Kariuki,Embakasi,2025-03-25,,52.0,773859159
+445,Kevin Auma,Mathare,2025-09-03,Follow Up,24.0,753743933
+446,Oscar Kariuki,Roysambu,2025-09-28,Screening,63.0,705411111
+447,Ivy Kariuki,Kibera,2025-06-16,,64.0,722585374
+448,Esther Mwangi,Kibera,,Health Talk,35.0,708133916
+449,Njoroge Omondi,Embakasi,2025-05-02,Counselling,64.0,756752871
+450,Purity Mwangi,Dagoretti,2025-09-03,,67.0,786695746
+451,Lilian Kariuki,Dagoretti,2025-03-31,Screening,42.0,776506182
+452,Lilian Mwangi,Embakasi,2025-02-14,Health Talk,68.0,773285068
+453,Kevin Wanjiku,Kasarani,2025-04-21,Health Talk,15.0,778185219
+454,Mary Mwangi,Embakasi,2025-02-24,Follow Up,67.0,755041821
+455,Kevin Ochieng,,2025-07-24,Referral,37.0,721111150
+456,Hassan Mwangi,Roysambu,2025-04-03,Screening,,726976048
+457,Purity Mwangi,Embakasi,,Health Talk,66.0,720135542
+458,Mary Otieno,Mathare,2025-04-25,Counselling,16.0,774305361
+459,Oscar Kariuki,Dagoretti,2025-04-06,Follow Up,35.0,711780707
+460,Cheryl Auma,Mathare,,Health Talk,67.0,729251908
+461,James Otieno,Embakasi,,,23.0,749975721
+462,Kevin Wanjiku,Kibera,,Referral,65.0,796638054
+463,Felix Auma,Embakasi,2025-01-28,Health Talk,47.0,772662529
+464,Brian Wanjiku,Langata,2025-05-06,,24.0,714286234
+465,Kevin Kariuki,Kibera,2025-03-06,Referral,34.0,766902689
+466,James Ochieng,Kibera,,Counselling,16.0,700922562
+467,Mary Omondi,Roysambu,2025-06-05,Health Talk,65.0,799631932
+468,Purity Auma,Langata,,,53.0,795076938
+469,Njoroge Kariuki,Langata,2025-02-05,Follow Up,50.0,757037302
+470,Grace Auma,,2025-08-03,Counselling,20.0,705186804
+471,Kevin Otieno,Kasarani,,Referral,67.0,785912057
+472,Samuel Omondi,Mathare,2025-03-02,Screening,49.0,766724678
+473,Ivy Mwangi,Dagoretti,,,55.0,715933649
+474,Kevin Mwangi,Mathare,,Counselling,41.0,791007411
+475,David Mwangi,,2025-07-02,Referral,23.0,780743347
+476,Oscar Ochieng,Langata,2025-07-04,Follow Up,38.0,726467066
+477,Njoroge Auma,Embakasi,2025-07-23,Follow Up,57.0,734957462
+478,Cheryl Ochieng,Kibera,2025-08-10,Referral,67.0,779863288
+479,Samuel Wanjiku,Roysambu,2025-08-21,,65.0,762110561
+480,Kevin Otieno,Mathare,2025-08-01,Referral,57.0,747559876
+481,Rose Mwangi,Langata,2025-05-19,Counselling,26.0,749493517
+482,Lilian Kariuki,Mathare,2025-01-15,Follow Up,44.0,786973861
+483,David Wanjiku,Langata,,Screening,31.0,706828117
+484,Rose Auma,Dagoretti,2025-04-15,Counselling,63.0,793174665
+485,Cheryl Auma,Roysambu,2025-07-22,Health Talk,35.0,793583165
+486,Mary Omondi,Roysambu,2025-08-08,Counselling,63.0,739237052
+487,Oscar Auma,Dagoretti,2025-09-03,Referral,38.0,788179215
+488,Felix Ochieng,Langata,2025-08-06,Health Talk,66.0,713588403
+489,Felix Omondi,Embakasi,2025-08-18,Referral,29.0,727262942
+490,Cheryl Wanjiku,Embakasi,2025-10-10,Counselling,33.0,743718264
+491,Cheryl Mwangi,Dagoretti,2025-06-18,Follow Up,41.0,766774764
+492,Felix Omondi,Dagoretti,,Follow Up,64.0,707128337
+493,James Mwangi,Langata,2025-05-26,Follow Up,27.0,780004097
+494,Rose Wanjiku,Mathare,2025-01-02,Counselling,25.0,723747538
+495,Esther Ochieng,Mathare,2025-09-21,Health Talk,32.0,715983366
+496,Purity Omondi,Embakasi,,Referral,46.0,730436115
+497,David Mwangi,Langata,2025-10-10,,64.0,755609573
+498,Esther Wanjiku,Mathare,,,17.0,799029388
+499,Rose Otieno,,2025-05-07,Follow Up,17.0,731969145
+500,Felix Wanjiku,Embakasi,,Health Talk,62.0,707324124

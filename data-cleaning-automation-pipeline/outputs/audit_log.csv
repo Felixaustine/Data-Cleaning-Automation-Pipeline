@@ -1,0 +1,7 @@
+check,value
+Raw rows,525
+Clean rows,500
+Rows removed,25
+Duplicate rows removed,25
+Records with missing visit date,123
+Records with missing site,56
